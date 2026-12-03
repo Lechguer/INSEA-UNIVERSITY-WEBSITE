@@ -43,6 +43,8 @@ Page_principale/
 
 Requires PHP 7.4 or newer.
 
+**Student login (optional):** copy `INSEA/Connexion/db.example.php` to `db.php` and fill in your local MySQL credentials. `db.php` is git-ignored.
+
 **With XAMPP**
 1. Put the project in the `htdocs` folder.
 2. Start **Apache**.
